@@ -1,0 +1,7 @@
+{
+  "name": "Cortex - Virtual Neural Brain",
+  "description": "An advanced AI-powered virtual brain featuring real-time neural visualization, voice interaction, and cognitive processing using Gemini 2.5 Flash and Pro.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
